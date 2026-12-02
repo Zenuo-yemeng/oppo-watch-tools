@@ -36,6 +36,7 @@
   > 这块表的 ROM **禁止 \`wm size\`**（会报 "forbidden to modify the resolution!"），所以改用 density；
   > 2× 时部分界面可能排版拥挤，随时用「还原」恢复。
 - **字体 1.0 / 1.2 / 1.4**：改系统 \`font_scale\`，只影响字体
+- **三击放大：开/关**：控制系统无障碍功能「三击屏幕放大」（\`accessibility_display_magnification_enabled\`），关掉后三击屏幕不再触发系统缩放；需要 Shizuku 权限。注意：这是**系统**的放大快捷方式，和上面的无障碍放大镜不是一个东西。
 - **还原显示与字体**：\`wm size reset\` + \`font_scale 1.0\`
 
 首次使用会请求 Shizuku 权限，无障碍服务会自动点「始终允许」，也可以手点。
@@ -105,3 +106,4 @@ adb uninstall com.dsh.watchloupe
 - 系统放大：1.5×（density 150）、2×（density 200）实测生效，点「还原」恢复 density 100；
   字体 1.4 实测生效并恢复 1.0
 - 发现并适配：本 ROM 禁止 \`wm size\`，所以系统放大改用 \`wm density\`
+- 三击放大开关（2026-12-02 加）：调用 \`settings put secure accessibility_display_magnification_enabled 1/0\`，实测开→1、关→0，\`dumpsys accessibility\` 同步变化
