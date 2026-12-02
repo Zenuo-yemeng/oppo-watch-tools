@@ -7,6 +7,7 @@
 - 无障碍截图放大（全屏 2.5×/4×/5.5×），可拖动平移、刷新
 - **放大后可直接操作**：轻点放大画面 = 点击下面的 App；「滑动」模式下拖动 = 滚动列表
 - 34px 小悬浮球，可拖动
+- 三击放大开关：主界面一键开/关系统无障碍「三击屏幕放大」（需要 Shizuku）
 - Shizuku 系统级放大：`wm density`（本 ROM 禁止 `wm size`）+ 字体 `font_scale`，一键还原
 - 文件：`watchloupe.apk`、`watchloupe-src.zip`、`watchloupe-README.md`、`watchloupe-INSTALL.md`
 
